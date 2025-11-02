@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <title>政府架構整理</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      background: #f4f5f8;
+      color: #222;
+    }
+    header {
+      padding: 22px;
+      text-align: center;
+      background: linear-gradient(135deg, #6c5ce7, #00b4d8);
+      color: white;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+    main {
+      max-width: 840px;
+      margin: 32px auto;
+      padding: 0 16px 48px;
+    }
+    .section-title {
+      font-size: 20px;
+      margin-bottom: 16px;
+      font-weight: 700;
+    }
+    .box {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+      padding: 20px;
+      margin-bottom: 28px;
+    }
+    .subtitle {
+      font-weight: 700;
+      font-size: 17px;
+      margin: 0 0 12px;
+    }
+    ul {
+      margin: 0;
+      padding-left: 22px;
+      line-height: 1.8;
+      font-size: 15px;
+    }
+    .flex-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .small-card {
+      background: #fdfdfd;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      border-radius: 10px;
+      padding: 14px 16px;
+      flex: 1 1 150px;
+      min-width: 150px;
+      text-align: center;
+      font-size: 16px;
+      font-weight: 600;
+    }
+    .back-link {
+      display: inline-block;
+      margin-top: 30px;
+      font-size: 15px;
+      color: #6c5ce7;
+      text-decoration: none;
+      border: 1px solid #6c5ce7;
+      padding: 8px 14px;
+      border-radius: 8px;
+      transition: all .15s;
+    }
+    .back-link:hover {
+      background: #6c5ce7;
+      color: #fff;
+    }
+    @media print {
+      header, .back-link {
+        display: none;
+      }
+      body {
+        background: white;
+      }
+      .box {
+        box-shadow: none;
+        page-break-inside: avoid;
+        border: 1px solid #ddd;
+      }
+      .small-card {
+        box-shadow: none;
+        border: 1px solid #ccc;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>政府架構整理</h1>
+  </header>
+
+  <main>
+    <div class="box">
+      <div class="subtitle">中央政府</div>
+      <div style="margin-bottom: 14px;">
+        主要由總統、副總統與五院組成：
+      </div>
+      <div class="flex-row">
+        <div class="small-card">總統</div>
+        <div class="small-card">副總統</div>
+        <div class="small-card">行政院</div>
+        <div class="small-card">立法院</div>
+        <div class="small-card">司法院</div>
+        <div class="small-card">考試院</div>
+        <div class="small-card">監察院</div>
+      </div>
+    </div>
+
+    <div class="box">
+      <div class="subtitle">地方政府</div>
+      <p style="margin-top:12px;">
+        地方層級依照行政區域劃分，通常包含：
+      </p>
+      <ul>
+        <li>直轄市政府／市議會</li>
+        <li>縣市政府／議會</li>
+        <li>鄉（鎮、市）公所</li>
+      </ul>
+    </div>
+
+    <a href="index.html" class="back-link">← 返回目錄</a>
+  </main>
+</body>
+</html>

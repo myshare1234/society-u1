@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <title>時序年表</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      background: #f4f5f8;
+      color: #222;
+    }
+    header {
+      padding: 22px;
+      text-align: center;
+      background: linear-gradient(135deg, #6c5ce7, #00b4d8);
+      color: white;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 24px;
+      letter-spacing: 1px;
+      font-weight: 700;
+    }
+    main {
+      max-width: 760px;
+      margin: 32px auto;
+      padding: 0 16px 48px;
+    }
+    .timeline {
+      margin-top: 10px;
+      padding-left: 0;
+      list-style: none;
+      border-left: 3px solid #6c5ce7;
+    }
+    .timeline-item {
+      position: relative;
+      padding: 12px 16px 12px 28px;
+      margin-bottom: 18px;
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+    }
+    .timeline-item::before {
+      content: "";
+      width: 12px;
+      height: 12px;
+      background: #6c5ce7;
+      border-radius: 50%;
+      position: absolute;
+      left: -6px;
+      top: 20px;
+    }
+    .year {
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .desc {
+      font-size: 15px;
+      line-height: 1.6;
+      color: #333;
+    }
+    .back-link {
+      display: inline-block;
+      margin-top: 30px;
+      font-size: 15px;
+      color: #6c5ce7;
+      text-decoration: none;
+      border: 1px solid #6c5ce7;
+      padding: 8px 14px;
+      border-radius: 8px;
+      transition: all .15s;
+    }
+    .back-link:hover {
+      background: #6c5ce7;
+      color: #fff;
+    }
+
+    @media print {
+      header, .back-link {
+        display: none;
+      }
+      body {
+        background: white;
+      }
+      main {
+        margin: 0;
+        padding: 0;
+      }
+      .timeline-item {
+        page-break-inside: avoid;
+        box-shadow: none;
+        border: 1px solid #ddd;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>時序年表</h1>
+  </header>
+
+  <main>
+    <ul class="timeline">
+      <li class="timeline-item">
+        <div class="year">西元1895年</div>
+        <div class="desc">清帝國 → 日本(李鴻章與伊藤博文在日本簽訂馬關條約)</div>
+      </li>
+      <li class="timeline-item">
+        <div class="year">西元1912年</div>
+        <div class="desc">中華民國成立(於1911年10月10日孫中山推翻清帝國)</div>
+      </li>
+      <li class="timeline-item">
+        <div class="year">民國34年(西元1945年)</div>
+        <div class="desc">日本 → 中華民國(第2次世界大戰結束，日本戰敗投降)</div>
+      </li>
+      <li class="timeline-item">
+        <div class="year">民國36年(西元1947年)</div>
+        <div class="desc">二二八事件(導火線:查緝私菸處理不當)</div>
+      </li>
+      <li class="timeline-item">
+        <div class="year">民國38年(西元1949年)</div>
+        <div class="desc">戒嚴(目的:防止中國共產黨影響人民)</div>
+      </li>
+      <li class="timeline-item">
+        <div class="year">民國68年(西元1979年)</div>
+        <div class="desc">美麗島事件(導火線:民眾為了追求言論自由，響應世界人權日)</div>
+      </li>
+      <li class="timeline-item">
+        <div class="year">民國76年(西元1987年)</div>
+        <div class="desc">解嚴(政府在人民的期待下解嚴)</div>
+      </li>
+      <li class="timeline-item">
+        <div class="year">民國85年(西元1996年)</div>
+        <div class="desc">總統民選(年滿20歲以上，就可以投票選出總統、副總統)</div>
+      </li>
+      <li class="timeline-item">
+        <div class="year">民國105年(西元2016年)</div>
+        <div class="desc">第一任女總統(蔡英文)</div>
+      </li>
+    </ul>
+
+    <a href="index.html" class="back-link">← 返回目錄</a>
+  </main>
+</body>
+</html>
